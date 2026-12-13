@@ -13,8 +13,8 @@ Units are millimetres.
 | `bowl_tilted.stl` | Mesh copy, for a 3D printer or a quick look. |
 | `build_bowl.py` | Builds the STEP and the STL from the numbers at the top. |
 | `fusion360/TiltedBowl/TiltedBowl.py` | Optional: rebuilds the bowl inside Fusion 360 with a feature tree. |
-| `preview.py` | Draws `preview_*.png` from the STL. Needs matplotlib. |
-| `preview_0.png` | Picture of the model (the other two are other angles). |
+| `preview.py` | Draws a picture from the STL. Needs matplotlib. |
+| `preview_0.png` | Picture of the model. |
 
 ## Open it in Fusion 360
 
